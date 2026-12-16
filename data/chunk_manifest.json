@@ -1,0 +1,144 @@
+{
+  "tensor_folder": "/workdir/ch2228/LLM_class_project/New_oct2026/st_seq_pipeline/outputs/P1/tensor",
+  "gtf": "/workdir/ch2228/LLM_class_project/New_oct2026/st_seq_pipeline/genome/gencode.vM39.primary_assembly.annotation.gtf.gz",
+  "match_on": "gene_name",
+  "primary_chroms_only": true,
+  "shuffle_seed": 0,
+  "chunk_size": 1000,
+  "min_datasets_measured": 1,
+  "n_chunks": 22,
+  "n_genes": 21390,
+  "n_datasets": 16,
+  "dataset_names": [
+    "E9.5_E1S1",
+    "E9.5_E2S1",
+    "E10.5_E1S1",
+    "E10.5_E2S1",
+    "E11.5_E1S1",
+    "E11.5_E1S2",
+    "E12.5_E1S1",
+    "E12.5_E2S1",
+    "E13.5_E1S1",
+    "E13.5_E1S2",
+    "E14.5_E1S1",
+    "E14.5_E2S2",
+    "E15.5_E1S1",
+    "E15.5_E2S1",
+    "E16.5_E1S1",
+    "E16.5_E2S8"
+  ],
+  "tensor_gene_order_sha1": "fee5b5fb493b04fe052db65a3d8ec7cbadbd0b16",
+  "corr_blocks": "lower triangle j <= i; block (j, i) = block (i, j).transpose(1, 0, 2)",
+  "chunks": [
+    {
+      "index": 0,
+      "n_genes": 1000,
+      "gene_order_sha1": "ca1e436f846263619c13b3b0daa70ffd0835ff90"
+    },
+    {
+      "index": 1,
+      "n_genes": 1000,
+      "gene_order_sha1": "cfc16064fc79c894531ed61272238f7ee3372c96"
+    },
+    {
+      "index": 2,
+      "n_genes": 1000,
+      "gene_order_sha1": "1c40c51d745f18a245703dbf39318643aa38b2dd"
+    },
+    {
+      "index": 3,
+      "n_genes": 1000,
+      "gene_order_sha1": "ac6cc98c8a3cb8aa2c4d7970fdca581c0330bbb4"
+    },
+    {
+      "index": 4,
+      "n_genes": 1000,
+      "gene_order_sha1": "3cf76b196f8765347bc8aa5ee03d7d9cb70abcd2"
+    },
+    {
+      "index": 5,
+      "n_genes": 1000,
+      "gene_order_sha1": "80f7d89e696b0f47f74c33c3f25b72108c70965b"
+    },
+    {
+      "index": 6,
+      "n_genes": 1000,
+      "gene_order_sha1": "dc157a1f3c2702d954476bfd000d01f121fa7402"
+    },
+    {
+      "index": 7,
+      "n_genes": 1000,
+      "gene_order_sha1": "d9f5717935aeb7fa8ba5a1f9f5eec4439a2965fd"
+    },
+    {
+      "index": 8,
+      "n_genes": 1000,
+      "gene_order_sha1": "c68264ca10b976b5d564d6b8706c59fe7308282d"
+    },
+    {
+      "index": 9,
+      "n_genes": 1000,
+      "gene_order_sha1": "16faa14bedd3fd56223df305dd8200a01a9d648c"
+    },
+    {
+      "index": 10,
+      "n_genes": 1000,
+      "gene_order_sha1": "66031e2aaea48db040bca940fa28c2b2173f2321"
+    },
+    {
+      "index": 11,
+      "n_genes": 1000,
+      "gene_order_sha1": "0c7315ad3d31769d85b1f42d743d08b9fc89d3fa"
+    },
+    {
+      "index": 12,
+      "n_genes": 1000,
+      "gene_order_sha1": "3ed4f5bff7b005d7e06536d802251e98f60dc553"
+    },
+    {
+      "index": 13,
+      "n_genes": 1000,
+      "gene_order_sha1": "42bac90eec5b71d1a8334c63febf59fa08e28fd2"
+    },
+    {
+      "index": 14,
+      "n_genes": 1000,
+      "gene_order_sha1": "78371e3e7a5dedb1ed478864ba0bf9332546bed5"
+    },
+    {
+      "index": 15,
+      "n_genes": 1000,
+      "gene_order_sha1": "b3feb92fc4eb5ffaa050e28143a8184f145aa792"
+    },
+    {
+      "index": 16,
+      "n_genes": 1000,
+      "gene_order_sha1": "2d71ef0f4b8a2c7f365a1d220b9b329259140ab7"
+    },
+    {
+      "index": 17,
+      "n_genes": 1000,
+      "gene_order_sha1": "0428868d2905788ef20a5ba7a34392bbabc63d05"
+    },
+    {
+      "index": 18,
+      "n_genes": 1000,
+      "gene_order_sha1": "c00b4eede40c23a56edaf305e47f0c85e2b1fb41"
+    },
+    {
+      "index": 19,
+      "n_genes": 1000,
+      "gene_order_sha1": "a9f8f171b0898f248068cf2b5d4650a1791857b1"
+    },
+    {
+      "index": 20,
+      "n_genes": 1000,
+      "gene_order_sha1": "35ba5a17c007f205fabc20c6aacc1bd91630c0f9"
+    },
+    {
+      "index": 21,
+      "n_genes": 390,
+      "gene_order_sha1": "eea69c29d9cbda3581879a02c79a315ef72a3bfa"
+    }
+  ]
+}
