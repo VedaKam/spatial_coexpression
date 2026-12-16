@@ -1,0 +1,40 @@
+# ============================================================================
+# Large binaries — regenerate, don't version.
+# Every path here is reproducible from code + the frozen bundle; see README.
+# ============================================================================
+
+features/                 # 1.7 GB pooled Borzoi features (chunk_{18,19,20}_P256.npy)
+*.npy
+*.npz                     # predictions, agg_pred_true caches, regions.npz
+*.tar                     # borzoi_min.tar (536 MB), record.tar (67 MB)
+*.zip                     # interp/l2_bundle.zip
+interp/l2_bundle/         # unpacked bundle; rebuild with scripts/make_l2_bundle.py
+
+# ============================================================================
+# Downloaded reference data (~69 MB). Re-download commands are in the README
+# and in each script's header.
+# ============================================================================
+
+interp/bio/go-basic.obo
+interp/bio/mgi.gaf.gz
+interp/bio/*.tsv          # ChIP-Atlas Suz12/Ezh2
+# NOTE: the JASPAR .txt IS tracked on purpose — it pins the motif database
+# version used in the results.
+
+# ============================================================================
+# Environment and cruft
+# ============================================================================
+
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+logs/                     # SLURM .out files; drop this line to keep the run record
+
+# ============================================================================
+# Tracked on purpose, stated here so nobody "cleans" them up:
+#   models/nosa_s{0..4}/model_best.pt   5 x 4.2 MB, the final ensemble
+#   results/**/*.{csv,json,png,txt}     evaluation summaries and figures
+#   interp/**/*.{csv,json,png}          interpretability outputs
+#   data/, chunk_gene_mappings/         targets and gene order
+# ============================================================================
