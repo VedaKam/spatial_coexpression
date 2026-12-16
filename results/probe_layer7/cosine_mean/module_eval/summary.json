@@ -1,0 +1,11 @@
+{
+  "n_modules_evaluated": 24,
+  "frac_modules_pred_dc_z_gt_2": 0.375,
+  "frac_modules_true_dc_z_gt_2": 1.0,
+  "effective_rank_pred_dc": 3.0888794080415263,
+  "effective_rank_true_dc": 2.609113236495716,
+  "spearman_excessPredDC_vs_ntest": 0.018173109012942463,
+  "spearman_excessPredDC_vs_ntrain": -0.18573294493009648,
+  "spearman_gap_vs_ntrain": -0.06568073696591234,
+  "note": "excess = AUROC - size-matched random-set null; gap = excess_true_dc - excess_pred_dc"
+}

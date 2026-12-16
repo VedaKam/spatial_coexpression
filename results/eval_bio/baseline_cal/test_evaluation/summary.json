@@ -1,0 +1,32 @@
+{
+  "scatter_all_test_pairs": {
+    "all_values": {
+      "pearson_r": 0.47240936757861685,
+      "spearman_r": 0.35914526521056145,
+      "mae": 0.032266564667224884,
+      "rmse": 0.051076874136924744,
+      "bias": 0.0006857353146187961,
+      "n": 26990583
+    },
+    "aggregated": {
+      "pearson_r": 0.49842483635711426,
+      "spearman_r": 0.36773424235324265,
+      "mae": 0.020737120881676674,
+      "rmse": 0.03312273323535919,
+      "bias": 0.003134966129437089,
+      "n": 2654746
+    }
+  },
+  "agg_method": "mean",
+  "model": "calibrated",
+  "source": "models/pearson_loss_baseline/test_evaluation",
+  "fit_on": "models/pearson_loss_baseline/zeroshot_val_best/predictions.npz",
+  "before": {
+    "pearson_r": 0.4857630720398658,
+    "spearman_r": 0.3677201265017151,
+    "mae": 0.030343051999807358,
+    "rmse": 0.04335678741335869,
+    "bias": 0.01601993851363659,
+    "n": 2654746
+  }
+}

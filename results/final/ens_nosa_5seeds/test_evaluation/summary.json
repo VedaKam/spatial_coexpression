@@ -1,0 +1,33 @@
+{
+  "scatter_all_test_pairs": {
+    "all_values": {
+      "pearson_r": 0.5429129796540879,
+      "spearman_r": 0.4418126683912708,
+      "mae": 0.030977724120020866,
+      "rmse": 0.049148816615343094,
+      "bias": 0.0017065497813746333,
+      "n": 26990583
+    },
+    "aggregated": {
+      "pearson_r": 0.6076182397736891,
+      "spearman_r": 0.48323090437641436,
+      "mae": 0.019325347617268562,
+      "rmse": 0.0309688039124012,
+      "bias": 0.0038337872829288244,
+      "n": 2654746
+    }
+  },
+  "agg_method": "mean",
+  "model": "ensemble",
+  "members": [
+    "results/loss_sweep/nosa_s0/test_evaluation",
+    "results/loss_sweep/nosa_s1/test_evaluation",
+    "results/final/nosa_s2/test_evaluation",
+    "results/final/nosa_s3/test_evaluation",
+    "results/final/nosa_s4/test_evaluation"
+  ],
+  "val_at_selected": {
+    "zs_pearson_r": 0.5881225747261655
+  },
+  "note": "val_r is the mean of the members, not the ensemble"
+}

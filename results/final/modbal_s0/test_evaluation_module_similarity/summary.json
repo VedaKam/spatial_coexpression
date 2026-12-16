@@ -1,0 +1,24 @@
+{
+  "scatter_all_test_pairs": {
+    "all_values": {
+      "pearson_r": 0.24327061972842223,
+      "spearman_r": 0.2383414112910939,
+      "mae": 0.08357933908700943,
+      "rmse": 0.17942732572555542,
+      "bias": 0.06056823953986168,
+      "n": 26990583
+    },
+    "aggregated": {
+      "pearson_r": 0.3160812051853199,
+      "spearman_r": 0.25992130447522815,
+      "mae": 0.0604637935757637,
+      "rmse": 0.15127111971378326,
+      "bias": 0.04716996103525162,
+      "n": 2654746
+    }
+  },
+  "agg_method": "mean",
+  "n_test_genes": 2315,
+  "model": "module_similarity_only",
+  "note": "scale-free score; use Pearson/AUROC, not MAE"
+}

@@ -1,0 +1,39 @@
+{
+  "data_path": "/ocean/projects/bio260067p/shared/data_chunks",
+  "emb_key": "_orig_mod.transformer.7",
+  "smoothie_csv": "DataS4_E16mouseEmbryo_nodeLabels_PCC0_4_clustPow2.csv",
+  "gene_col": null,
+  "label_col": "community_label",
+  "n_total_chunks": 21,
+  "mode": "cv",
+  "train_chunks": "0-16",
+  "val_chunk": 17,
+  "test_chunks": "18-20",
+  "n_folds": 7,
+  "input_dim": 1536,
+  "spatial_dim": 4096,
+  "windows": [
+    64
+  ],
+  "channels": [
+    512
+  ],
+  "min_module_size": 5,
+  "min_train_members": 3,
+  "min_test_members": 2,
+  "modules": null,
+  "model": "shared",
+  "shared_steps": 6000,
+  "hidden": 128,
+  "dropout": 0.2,
+  "lr": 0.0003,
+  "weight_decay": 0.01,
+  "batch_size": 256,
+  "max_steps": 2000,
+  "eval_every": 100,
+  "patience": 5,
+  "n_null": 50,
+  "seed": 0,
+  "cache_dir": "results/module_clf_features",
+  "out_dir": "results/module_classifiers_cv_shared"
+}

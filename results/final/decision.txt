@@ -1,0 +1,19 @@
+
+================ EXPERIMENT A: final encoder ================
+  [PASS] ensemble validation r higher: no self-attention 0.6193 vs current 0.6026
+  [PASS] test r not worse: diff +0.0017 [-0.0061, +0.0104]
+  [PASS] test top-10 not worse: diff +0.0126 [+0.0031, +0.0208]
+  [PASS] cluster ARI not clearly worse: diff +0.0186 [-0.1791, +0.1370]
+  => Experiment A PASSES: switch to the no-self-attention ensemble
+
+================ EXPERIMENT B: class-balanced module head ================
+  [FAIL] seed 0 validation r >= 0.575: 0.5599 (no module head: 0.5814)
+  [FAIL] seed 0 small_mod_ratio improves (interval > 0): +0.0233 [-0.0215, +0.0688] over 8 small modules
+  [FAIL] seed 0 small_mod_lift improves (interval > 0): +0.3309 [-0.2170, +12.6720] over 8 small modules
+  [FAIL] seed 1 validation r >= 0.575: 0.5695 (no module head: 0.5835)
+  [FAIL] seed 1 small_mod_ratio improves (interval > 0): -0.0005 [-0.0653, +0.0721] over 8 small modules
+  [FAIL] seed 1 small_mod_lift improves (interval > 0): -0.2091 [-1.3775, +15.1279] over 8 small modules
+  => Experiment B FAILS: report that module supervision does not help small modules
+
+================ FINAL MODEL ================
+  5-seed ensemble WITHOUT self-attention: results/final/ens_nosa_5seeds

@@ -1,0 +1,35 @@
+{
+  "scatter_all_test_pairs": {
+    "all_values": {
+      "pearson_r": 0.5464798199969482,
+      "spearman_r": 0.44096014908500075,
+      "mae": 0.03024553880095482,
+      "rmse": 0.0485285222530365,
+      "bias": 0.0007063884986564517,
+      "n": 26990583
+    },
+    "aggregated": {
+      "pearson_r": 0.6082548955256276,
+      "spearman_r": 0.4720386082129074,
+      "mae": 0.01872469298541546,
+      "rmse": 0.030354943126440048,
+      "bias": 0.003195681143552065,
+      "n": 2654746
+    }
+  },
+  "agg_method": "mean",
+  "model": "calibrated",
+  "source": "results/module_coexpr_sweep/ens_ref_5seeds/test_evaluation",
+  "fit_on": "results/eval_bio/checks/val_predictions_ensemble.npz",
+  "before": {
+    "pearson_r": 0.6054263218685194,
+    "spearman_r": 0.4730161400587775,
+    "mae": 0.019860638305544853,
+    "rmse": 0.03148027881979942,
+    "bias": 0.004311106633394957,
+    "n": 2654746
+  },
+  "val_at_selected": {
+    "zs_pearson_r": 0.5551790366966615
+  }
+}

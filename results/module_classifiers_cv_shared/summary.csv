@@ -1,0 +1,2 @@
+model,setting,n_modules,median_auroc,median_z,frac_z_gt_2,median_lift
+shared,P64_C512,56,0.8855483593523867,3.440592800759328,0.6964285714285714,51.999719687240855
