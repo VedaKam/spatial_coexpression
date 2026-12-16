@@ -1,0 +1,20 @@
+# P4 Borzoi (borzoi-pytorch needs transformers>=4.57.6, so it cannot share the Enformer env).
+# Create:  conda env create -f envs/p4_borzoi.yml
+# Freeze:  conda env export -n stseq-p4-borzoi > envs/p4_borzoi.lock.yml   (after it works)
+# torch==2.8.0 is pinned to a CUDA 12 build. Newer default PyPI wheels are CUDA 13
+# and need NVIDIA driver >= 580; check `nvidia-smi` on your GPU nodes and adjust.
+name: stseq-p4-borzoi
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - pip:
+      - torch==2.8.0
+      - borzoi-pytorch==0.5.1
+      - transformers>=4.57.6,<5
+      - numpy
+      - pandas
+      - h5py
+      - safetensors
+      - session-info==1.0.1
