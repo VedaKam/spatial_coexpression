@@ -1,0 +1,242 @@
+{
+  "n_annotated": 1632,
+  "n_terms": 1583,
+  "expected_mean": 0.05634422015542452,
+  "conditions": {
+    "predicted_top10": {
+      "n_genes": 1626,
+      "mean_share": 0.09391143911439113,
+      "enrichment_over_chance": 1.66061711764734,
+      "enrichment_ci95": [
+        1.5725316491654238,
+        1.7486501649045516
+      ],
+      "genes_above_chance": 687,
+      "genes_below_chance": 935
+    },
+    "true_top10": {
+      "n_genes": 1626,
+      "mean_share": 0.1039360393603936,
+      "enrichment_over_chance": 1.8378801105592697,
+      "enrichment_ci95": [
+        1.7424833909759256,
+        1.937300614167843
+      ],
+      "genes_above_chance": 750,
+      "genes_below_chance": 872
+    },
+    "predicted_bottom10": {
+      "n_genes": 1626,
+      "mean_share": 0.0513530135301353,
+      "enrichment_over_chance": 0.9080650250396392,
+      "enrichment_ci95": [
+        0.8355507548682434,
+        0.9797792947459285
+      ],
+      "genes_above_chance": 384,
+      "genes_below_chance": 1238
+    }
+  },
+  "top_terms": [
+    {
+      "term": "GO:0060048",
+      "name": "cardiac muscle contraction",
+      "genes": 7,
+      "partner_pairs_sharing": 16,
+      "expected": 0.26,
+      "ratio": 62.13
+    },
+    {
+      "term": "GO:0010975",
+      "name": "regulation of neuron projection development",
+      "genes": 8,
+      "partner_pairs_sharing": 12,
+      "expected": 0.34,
+      "ratio": 34.95
+    },
+    {
+      "term": "GO:0006936",
+      "name": "muscle contraction",
+      "genes": 8,
+      "partner_pairs_sharing": 11,
+      "expected": 0.34,
+      "ratio": 32.04
+    },
+    {
+      "term": "GO:0045214",
+      "name": "sarcomere organization",
+      "genes": 10,
+      "partner_pairs_sharing": 15,
+      "expected": 0.55,
+      "ratio": 27.18
+    },
+    {
+      "term": "GO:0007409",
+      "name": "axonogenesis",
+      "genes": 14,
+      "partner_pairs_sharing": 26,
+      "expected": 1.12,
+      "ratio": 23.3
+    },
+    {
+      "term": "GO:0050808",
+      "name": "synapse organization",
+      "genes": 13,
+      "partner_pairs_sharing": 11,
+      "expected": 0.96,
+      "ratio": 11.5
+    },
+    {
+      "term": "GO:0090090",
+      "name": "negative regulation of canonical Wnt signaling pathway",
+      "genes": 15,
+      "partner_pairs_sharing": 11,
+      "expected": 1.29,
+      "ratio": 8.54
+    },
+    {
+      "term": "GO:0001764",
+      "name": "neuron migration",
+      "genes": 21,
+      "partner_pairs_sharing": 19,
+      "expected": 2.58,
+      "ratio": 7.38
+    },
+    {
+      "term": "GO:0016477",
+      "name": "cell migration",
+      "genes": 36,
+      "partner_pairs_sharing": 51,
+      "expected": 7.73,
+      "ratio": 6.6
+    },
+    {
+      "term": "GO:0030336",
+      "name": "negative regulation of cell migration",
+      "genes": 24,
+      "partner_pairs_sharing": 21,
+      "expected": 3.38,
+      "ratio": 6.2
+    },
+    {
+      "term": "GO:0000226",
+      "name": "microtubule cytoskeleton organization",
+      "genes": 20,
+      "partner_pairs_sharing": 13,
+      "expected": 2.33,
+      "ratio": 5.58
+    },
+    {
+      "term": "GO:0007010",
+      "name": "cytoskeleton organization",
+      "genes": 24,
+      "partner_pairs_sharing": 18,
+      "expected": 3.38,
+      "ratio": 5.32
+    },
+    {
+      "term": "GO:0006457",
+      "name": "protein folding",
+      "genes": 19,
+      "partner_pairs_sharing": 11,
+      "expected": 2.1,
+      "ratio": 5.25
+    },
+    {
+      "term": "GO:0006511",
+      "name": "ubiquitin-dependent protein catabolic process",
+      "genes": 23,
+      "partner_pairs_sharing": 15,
+      "expected": 3.1,
+      "ratio": 4.83
+    },
+    {
+      "term": "GO:0043524",
+      "name": "negative regulation of neuron apoptotic process",
+      "genes": 28,
+      "partner_pairs_sharing": 22,
+      "expected": 4.64,
+      "ratio": 4.75
+    },
+    {
+      "term": "GO:0007626",
+      "name": "locomotory behavior",
+      "genes": 21,
+      "partner_pairs_sharing": 10,
+      "expected": 2.58,
+      "ratio": 3.88
+    },
+    {
+      "term": "GO:0010976",
+      "name": "positive regulation of neuron projection development",
+      "genes": 24,
+      "partner_pairs_sharing": 13,
+      "expected": 3.38,
+      "ratio": 3.84
+    },
+    {
+      "term": "GO:0010629",
+      "name": "negative regulation of gene expression",
+      "genes": 35,
+      "partner_pairs_sharing": 23,
+      "expected": 7.3,
+      "ratio": 3.15
+    },
+    {
+      "term": "GO:0030154",
+      "name": "cell differentiation",
+      "genes": 27,
+      "partner_pairs_sharing": 13,
+      "expected": 4.3,
+      "ratio": 3.02
+    },
+    {
+      "term": "GO:0008285",
+      "name": "negative regulation of cell population proliferation",
+      "genes": 39,
+      "partner_pairs_sharing": 27,
+      "expected": 9.09,
+      "ratio": 2.97
+    },
+    {
+      "term": "GO:0007186",
+      "name": "G protein-coupled receptor signaling pathway",
+      "genes": 41,
+      "partner_pairs_sharing": 28,
+      "expected": 10.06,
+      "ratio": 2.78
+    },
+    {
+      "term": "GO:0006338",
+      "name": "chromatin remodeling",
+      "genes": 33,
+      "partner_pairs_sharing": 17,
+      "expected": 6.47,
+      "ratio": 2.63
+    },
+    {
+      "term": "GO:0008283",
+      "name": "cell population proliferation",
+      "genes": 33,
+      "partner_pairs_sharing": 17,
+      "expected": 6.47,
+      "ratio": 2.63
+    },
+    {
+      "term": "GO:0070374",
+      "name": "positive regulation of ERK1 and ERK2 cascade",
+      "genes": 28,
+      "partner_pairs_sharing": 12,
+      "expected": 4.64,
+      "ratio": 2.59
+    },
+    {
+      "term": "GO:0030335",
+      "name": "positive regulation of cell migration",
+      "genes": 32,
+      "partner_pairs_sharing": 13,
+      "expected": 6.08,
+      "ratio": 2.14
+    }
+  ]
+}

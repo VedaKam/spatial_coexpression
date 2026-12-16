@@ -1,0 +1,170 @@
+{
+  "n_genes": 2315,
+  "n_pairs": 2654746,
+  "chance_top10": 0.00432152117545376,
+  "centre_window_kb": [
+    0.0,
+    2.048
+  ],
+  "similarity": {
+    "final_model": {
+      "pearson": 0.6076182397736871,
+      "spearman": 0.4832309043764151,
+      "top10": 0.18401727861771058
+    },
+    "centre": {
+      "pearson": 0.18482187198468789,
+      "spearman": 0.18412189642312862,
+      "top10": 0.03943844492440605,
+      "corr_with_model_predictions": 0.27603626161158146
+    },
+    "centre_8kb": {
+      "pearson": 0.18576194237960034,
+      "spearman": 0.18409996773199386,
+      "top10": 0.03602591792656588,
+      "corr_with_model_predictions": 0.27949568679988257
+    },
+    "central_10": {
+      "pearson": 0.12795778624956083,
+      "spearman": 0.13160059729588966,
+      "top10": 0.022980561555075597,
+      "corr_with_model_predictions": 0.193999209696317
+    },
+    "distal": {
+      "pearson": 0.036507411139852536,
+      "spearman": 0.03805964441157785,
+      "top10": 0.010712742980561555,
+      "corr_with_model_predictions": 0.05325785804417171
+    },
+    "all": {
+      "pearson": 0.05308809918569286,
+      "spearman": 0.05590850916395803,
+      "top10": 0.012699784017278618,
+      "corr_with_model_predictions": 0.07889547732826045
+    }
+  },
+  "top_channels_pair_r": [
+    {
+      "channel": 1082,
+      "pair_r_with_true": 0.1232,
+      "module_F": 12.5609
+    },
+    {
+      "channel": 737,
+      "pair_r_with_true": 0.1231,
+      "module_F": 13.6049
+    },
+    {
+      "channel": 229,
+      "pair_r_with_true": 0.121,
+      "module_F": 12.1675
+    },
+    {
+      "channel": 1333,
+      "pair_r_with_true": 0.1199,
+      "module_F": 25.8651
+    },
+    {
+      "channel": 1206,
+      "pair_r_with_true": 0.1186,
+      "module_F": 15.2616
+    },
+    {
+      "channel": 133,
+      "pair_r_with_true": 0.1121,
+      "module_F": 12.6298
+    },
+    {
+      "channel": 390,
+      "pair_r_with_true": 0.106,
+      "module_F": 13.5139
+    },
+    {
+      "channel": 502,
+      "pair_r_with_true": 0.1048,
+      "module_F": 11.335
+    },
+    {
+      "channel": 516,
+      "pair_r_with_true": 0.0976,
+      "module_F": 13.9442
+    },
+    {
+      "channel": 1397,
+      "pair_r_with_true": 0.0976,
+      "module_F": 17.5725
+    }
+  ],
+  "top_channels_module_F": [
+    {
+      "channel": 1302,
+      "module_F": 26.2124,
+      "pair_r_with_true": 0.0848
+    },
+    {
+      "channel": 1333,
+      "module_F": 25.8651,
+      "pair_r_with_true": 0.1199
+    },
+    {
+      "channel": 605,
+      "module_F": 22.4649,
+      "pair_r_with_true": 0.0935
+    },
+    {
+      "channel": 881,
+      "module_F": 21.5444,
+      "pair_r_with_true": 0.0514
+    },
+    {
+      "channel": 706,
+      "module_F": 20.6574,
+      "pair_r_with_true": 0.0637
+    },
+    {
+      "channel": 1188,
+      "module_F": 18.9852,
+      "pair_r_with_true": 0.0701
+    },
+    {
+      "channel": 466,
+      "module_F": 18.949,
+      "pair_r_with_true": 0.0934
+    },
+    {
+      "channel": 1277,
+      "module_F": 18.8926,
+      "pair_r_with_true": 0.0932
+    },
+    {
+      "channel": 785,
+      "module_F": 18.8746,
+      "pair_r_with_true": 0.0678
+    },
+    {
+      "channel": 583,
+      "module_F": 18.5855,
+      "pair_r_with_true": 0.0734
+    }
+  ],
+  "flagged_channels": {
+    "293": {
+      "ribosomal_genes": 11,
+      "mean_z_ribosomal": 2.83149519857837,
+      "mean_z_other": -0.013518423257101628,
+      "cohens_d": 2.212167005856364,
+      "pair_r_with_true": 0.01409323921706783,
+      "rank_pair_r": 1147,
+      "module_F_rank": 1465
+    },
+    "682": {
+      "ribosomal_genes": 11,
+      "mean_z_ribosomal": 2.7025746235436343,
+      "mean_z_other": -0.012902917039487795,
+      "cohens_d": 2.1222511456201354,
+      "pair_r_with_true": 0.025119283760115053,
+      "rank_pair_r": 719,
+      "module_F_rank": 1085
+    }
+  }
+}

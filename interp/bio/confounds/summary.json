@@ -1,0 +1,123 @@
+{
+  "n_genes": 2315,
+  "dup_genes": [
+    "Lmbr1",
+    "Gm28040",
+    "Gm16364",
+    "Ddit3",
+    "Arhgap26",
+    "Ptp4a1",
+    "Nrg1",
+    "E330034G19Rik"
+  ],
+  "subsets": [
+    {
+      "subset": "all pairs",
+      "n_pairs": 2654746,
+      "pearson": 0.6076182397736809,
+      "mean_true_r": 0.005682268645614386,
+      "mean_pred_r": 0.00951605848968029,
+      "top10": 0.18431965442764578,
+      "n_genes_top10": 2315
+    },
+    {
+      "subset": "overlapping windows (same chr, < 524 kb)",
+      "n_pairs": 2338,
+      "pearson": 0.5235626987568878,
+      "mean_true_r": 0.012487075291574001,
+      "mean_pred_r": 0.014560578390955925,
+      "top10": NaN,
+      "n_genes_top10": 0
+    },
+    {
+      "subset": "same chr, 524 kb - 2 Mb",
+      "n_pairs": 4805,
+      "pearson": 0.6220618753742373,
+      "mean_true_r": 0.007643970660865307,
+      "mean_pred_r": 0.010898753069341183,
+      "top10": 0.5571428571428572,
+      "n_genes_top10": 7
+    },
+    {
+      "subset": "same chr, > 2 Mb",
+      "n_pairs": 138469,
+      "pearson": 0.6132662927800056,
+      "mean_true_r": 0.005671362392604351,
+      "mean_pred_r": 0.0097631411626935,
+      "top10": 0.3676025917926566,
+      "n_genes_top10": 2315
+    },
+    {
+      "subset": "different chromosomes",
+      "n_pairs": 2509134,
+      "pearson": 0.6073973722612772,
+      "mean_true_r": 0.0056727733463048935,
+      "mean_pred_r": 0.009495074860751629,
+      "top10": 0.1867386609071274,
+      "n_genes_top10": 2315
+    },
+    {
+      "subset": "same name family",
+      "n_pairs": 3137,
+      "pearson": 0.8012303465974617,
+      "mean_true_r": 0.029920997098088264,
+      "mean_pred_r": 0.025425106287002563,
+      "top10": 0.604040404040404,
+      "n_genes_top10": 99
+    },
+    {
+      "subset": "excl. overlapping windows",
+      "n_pairs": 2652408,
+      "pearson": 0.6077316701242589,
+      "mean_true_r": 0.005676270462572575,
+      "mean_pred_r": 0.009511612355709076,
+      "top10": 0.18453563714902807,
+      "n_genes_top10": 2315
+    },
+    {
+      "subset": "excl. same family",
+      "n_pairs": 2651609,
+      "pearson": 0.606419152061141,
+      "mean_true_r": 0.005653593223541975,
+      "mean_pred_r": 0.009497237391769886,
+      "top10": 0.18280777537796974,
+      "n_genes_top10": 2315
+    },
+    {
+      "subset": "excl. duplicated genes",
+      "n_pairs": 2636287,
+      "pearson": 0.6070858670635868,
+      "mean_true_r": 0.005663619842380285,
+      "mean_pred_r": 0.009519252926111221,
+      "top10": 0.1846553966189857,
+      "n_genes_top10": 2307
+    },
+    {
+      "subset": "CLEAN: excl. overlap, < 2 Mb, family, duplicated genes",
+      "n_pairs": 2626125,
+      "pearson": 0.6059563793554394,
+      "mean_true_r": 0.005626024212688208,
+      "mean_pred_r": 0.009493968449532986,
+      "top10": 0.18305158214130904,
+      "n_genes_top10": 2307
+    },
+    {
+      "subset": "CLEAN and different chromosomes",
+      "n_pairs": 2488792,
+      "pearson": 0.6056509516708201,
+      "mean_true_r": 0.005625508725643158,
+      "mean_pred_r": 0.009480265900492668,
+      "top10": 0.18543563068920674,
+      "n_genes_top10": 2307
+    }
+  ],
+  "pearson_ci95_all": [
+    0.5805895531685776,
+    0.6408416514801051
+  ],
+  "pearson_ci95_clean": [
+    0.5788844264956348,
+    0.6379766039166647
+  ],
+  "family_rule": "leading letters of the symbol; Rpl/Rps -> Rp, Mrpl/Mrps -> Mrp; a trailing lowercase letter dropped when 4+ letters; Gm#### and *Rik genes have no family"
+}

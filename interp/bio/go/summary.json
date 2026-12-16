@@ -1,0 +1,253 @@
+{
+  "n_annotated": 1632,
+  "n_terms": 1583,
+  "expected_mean": 0.05801204602012478,
+  "conditions": {
+    "predicted_top10": {
+      "n_genes": 1632,
+      "mean_share": 0.10134803921568628,
+      "enrichment_over_chance": 1.7470171484820227,
+      "enrichment_ci95": [
+        1.648810067949844,
+        1.8468697603017392
+      ],
+      "genes_above_chance": 713,
+      "genes_below_chance": 919
+    },
+    "true_top10": {
+      "n_genes": 1632,
+      "mean_share": 0.11127450980392158,
+      "enrichment_over_chance": 1.9181276551652682,
+      "enrichment_ci95": [
+        1.8206449367972495,
+        2.0270277503099035
+      ],
+      "genes_above_chance": 780,
+      "genes_below_chance": 852
+    },
+    "predicted_bottom10": {
+      "n_genes": 1632,
+      "mean_share": 0.05257352941176471,
+      "enrichment_over_chance": 0.9062519428038548,
+      "enrichment_ci95": [
+        0.8363899789011451,
+        0.9772015357483871
+      ],
+      "genes_above_chance": 391,
+      "genes_below_chance": 1241
+    },
+    "baseline_top10": {
+      "n_genes": 1632,
+      "mean_share": 0.09895833333333336,
+      "enrichment_over_chance": 1.7058238783545752,
+      "enrichment_ci95": [
+        1.6120088211730037,
+        1.805861242326836
+      ],
+      "genes_above_chance": 691,
+      "genes_below_chance": 941
+    }
+  },
+  "top_terms": [
+    {
+      "term": "GO:0140236",
+      "name": "translation at presynapse",
+      "genes": 4,
+      "partner_pairs_sharing": 12,
+      "expected": 0.07,
+      "ratio": 163.1
+    },
+    {
+      "term": "GO:0140242",
+      "name": "translation at postsynapse",
+      "genes": 4,
+      "partner_pairs_sharing": 12,
+      "expected": 0.07,
+      "ratio": 163.1
+    },
+    {
+      "term": "GO:1901740",
+      "name": "negative regulation of myoblast fusion",
+      "genes": 6,
+      "partner_pairs_sharing": 27,
+      "expected": 0.18,
+      "ratio": 146.79
+    },
+    {
+      "term": "GO:0006941",
+      "name": "striated muscle contraction",
+      "genes": 7,
+      "partner_pairs_sharing": 27,
+      "expected": 0.26,
+      "ratio": 104.85
+    },
+    {
+      "term": "GO:0042776",
+      "name": "proton motive force-driven mitochondrial ATP synthesis",
+      "genes": 5,
+      "partner_pairs_sharing": 10,
+      "expected": 0.12,
+      "ratio": 81.55
+    },
+    {
+      "term": "GO:0002181",
+      "name": "cytoplasmic translation",
+      "genes": 12,
+      "partner_pairs_sharing": 66,
+      "expected": 0.81,
+      "ratio": 81.55
+    },
+    {
+      "term": "GO:0006412",
+      "name": "translation",
+      "genes": 13,
+      "partner_pairs_sharing": 66,
+      "expected": 0.96,
+      "ratio": 69.0
+    },
+    {
+      "term": "GO:0060048",
+      "name": "cardiac muscle contraction",
+      "genes": 7,
+      "partner_pairs_sharing": 16,
+      "expected": 0.26,
+      "ratio": 62.13
+    },
+    {
+      "term": "GO:0010975",
+      "name": "regulation of neuron projection development",
+      "genes": 8,
+      "partner_pairs_sharing": 12,
+      "expected": 0.34,
+      "ratio": 34.95
+    },
+    {
+      "term": "GO:0045214",
+      "name": "sarcomere organization",
+      "genes": 10,
+      "partner_pairs_sharing": 18,
+      "expected": 0.55,
+      "ratio": 32.62
+    },
+    {
+      "term": "GO:0006936",
+      "name": "muscle contraction",
+      "genes": 8,
+      "partner_pairs_sharing": 10,
+      "expected": 0.34,
+      "ratio": 29.13
+    },
+    {
+      "term": "GO:0007409",
+      "name": "axonogenesis",
+      "genes": 14,
+      "partner_pairs_sharing": 26,
+      "expected": 1.12,
+      "ratio": 23.3
+    },
+    {
+      "term": "GO:0050808",
+      "name": "synapse organization",
+      "genes": 13,
+      "partner_pairs_sharing": 11,
+      "expected": 0.96,
+      "ratio": 11.5
+    },
+    {
+      "term": "GO:0090090",
+      "name": "negative regulation of canonical Wnt signaling pathway",
+      "genes": 15,
+      "partner_pairs_sharing": 11,
+      "expected": 1.29,
+      "ratio": 8.54
+    },
+    {
+      "term": "GO:0001764",
+      "name": "neuron migration",
+      "genes": 21,
+      "partner_pairs_sharing": 19,
+      "expected": 2.58,
+      "ratio": 7.38
+    },
+    {
+      "term": "GO:0016477",
+      "name": "cell migration",
+      "genes": 36,
+      "partner_pairs_sharing": 53,
+      "expected": 7.73,
+      "ratio": 6.86
+    },
+    {
+      "term": "GO:0030336",
+      "name": "negative regulation of cell migration",
+      "genes": 24,
+      "partner_pairs_sharing": 21,
+      "expected": 3.38,
+      "ratio": 6.2
+    },
+    {
+      "term": "GO:0006457",
+      "name": "protein folding",
+      "genes": 19,
+      "partner_pairs_sharing": 13,
+      "expected": 2.1,
+      "ratio": 6.2
+    },
+    {
+      "term": "GO:0000226",
+      "name": "microtubule cytoskeleton organization",
+      "genes": 20,
+      "partner_pairs_sharing": 13,
+      "expected": 2.33,
+      "ratio": 5.58
+    },
+    {
+      "term": "GO:0007010",
+      "name": "cytoskeleton organization",
+      "genes": 24,
+      "partner_pairs_sharing": 17,
+      "expected": 3.38,
+      "ratio": 5.02
+    },
+    {
+      "term": "GO:0006511",
+      "name": "ubiquitin-dependent protein catabolic process",
+      "genes": 23,
+      "partner_pairs_sharing": 15,
+      "expected": 3.1,
+      "ratio": 4.83
+    },
+    {
+      "term": "GO:0043524",
+      "name": "negative regulation of neuron apoptotic process",
+      "genes": 28,
+      "partner_pairs_sharing": 22,
+      "expected": 4.64,
+      "ratio": 4.75
+    },
+    {
+      "term": "GO:0007626",
+      "name": "locomotory behavior",
+      "genes": 21,
+      "partner_pairs_sharing": 12,
+      "expected": 2.58,
+      "ratio": 4.66
+    },
+    {
+      "term": "GO:0010976",
+      "name": "positive regulation of neuron projection development",
+      "genes": 24,
+      "partner_pairs_sharing": 14,
+      "expected": 3.38,
+      "ratio": 4.14
+    },
+    {
+      "term": "GO:0007283",
+      "name": "spermatogenesis",
+      "genes": 49,
+      "partner_pairs_sharing": 51,
+      "expected": 14.42,
+      "ratio": 3.54
+    }
+  ]
+}

@@ -1,0 +1,158 @@
+{
+  "n_genes": 2315,
+  "cpg_class_counts": {
+    "HCP": 1188,
+    "LCP": 615,
+    "ICP": 512
+  },
+  "prc2_targets": 34,
+  "cpg_class": {
+    "reference": "HCP",
+    "groups": [
+      {
+        "group": "HCP",
+        "n": 1188,
+        "mean_row_r": 0.5569141169753447,
+        "mean_top10": 0.20883838383838385,
+        "mean_mae": 0.021080001922142426,
+        "mean_true_top10_mean_r": 0.15231399741243282
+      },
+      {
+        "group": "ICP",
+        "n": 512,
+        "mean_row_r": 0.4139952263392907,
+        "mean_top10": 0.174609375,
+        "mean_mae": 0.018703178307077906,
+        "mean_true_top10_mean_r": 0.13960226994822733,
+        "row_r_minus_HCP": [
+          -0.1429,
+          -0.1738,
+          -0.1108
+        ]
+      },
+      {
+        "group": "LCP",
+        "n": 615,
+        "mean_row_r": 0.3293765544467211,
+        "mean_top10": 0.14504065040650407,
+        "mean_mae": 0.016318142065036345,
+        "mean_true_top10_mean_r": 0.1306242146506542,
+        "row_r_minus_HCP": [
+          -0.2275,
+          -0.2574,
+          -0.198
+        ]
+      }
+    ],
+    "adjusted_row_r_effect_vs_reference": {
+      "ICP": [
+        -0.131,
+        -0.1617,
+        -0.1011
+      ],
+      "LCP": [
+        -0.2073,
+        -0.2331,
+        -0.1804
+      ],
+      "true_strength": [
+        0.9342,
+        0.8445,
+        1.0259
+      ]
+    }
+  },
+  "promoter_group": {
+    "reference": "HCP, not PRC2",
+    "groups": [
+      {
+        "group": "HCP + PRC2",
+        "n": 27,
+        "mean_row_r": 0.4671864829115489,
+        "mean_top10": 0.1925925925925926,
+        "mean_mae": 0.019026459401680365,
+        "mean_true_top10_mean_r": 0.14805516648899625,
+        "row_r_minus_HCP, not PRC2": [
+          -0.0918,
+          -0.2023,
+          0.0083
+        ]
+      },
+      {
+        "group": "HCP, not PRC2",
+        "n": 1161,
+        "mean_row_r": 0.5590008061396189,
+        "mean_top10": 0.2092161929371232,
+        "mean_mae": 0.02112775872494387,
+        "mean_true_top10_mean_r": 0.15241303999204764
+      },
+      {
+        "group": "ICP / LCP",
+        "n": 1127,
+        "mean_row_r": 0.36781910991166844,
+        "mean_top10": 0.15847382431233364,
+        "mean_mae": 0.01740167228324866,
+        "mean_true_top10_mean_r": 0.13470297624103347,
+        "row_r_minus_HCP, not PRC2": [
+          -0.1912,
+          -0.215,
+          -0.167
+        ]
+      }
+    ],
+    "adjusted_row_r_effect_vs_reference": {
+      "HCP + PRC2": [
+        -0.0877,
+        -0.1861,
+        0.0032
+      ],
+      "ICP / LCP": [
+        -0.1745,
+        -0.1966,
+        -0.1533
+      ],
+      "true_strength": [
+        0.9403,
+        0.85,
+        1.0367
+      ]
+    }
+  },
+  "pair_level": [
+    {
+      "pair_type": "HCP + PRC2 x HCP, not PRC2",
+      "n_pairs": 31340,
+      "pearson_pred_true": 0.6065341575384401,
+      "mean_true_r": 0.0049021379090845585,
+      "mean_pred_r": 0.009166274219751358
+    },
+    {
+      "pair_type": "HCP + PRC2 x ICP / LCP",
+      "n_pairs": 30171,
+      "pearson_pred_true": 0.5565351297779629,
+      "mean_true_r": 0.0023352960124611855,
+      "mean_pred_r": 0.005351709667593241
+    },
+    {
+      "pair_type": "HCP, not PRC2 x HCP, not PRC2",
+      "n_pairs": 673299,
+      "pearson_pred_true": 0.6520508282637182,
+      "mean_true_r": 0.014060062356293201,
+      "mean_pred_r": 0.018364084884524345
+    },
+    {
+      "pair_type": "HCP, not PRC2 x ICP / LCP",
+      "n_pairs": 1304152,
+      "pearson_pred_true": 0.5781425539030725,
+      "mean_true_r": 0.0030742213129997253,
+      "mean_pred_r": 0.007007530424743891
+    },
+    {
+      "pair_type": "ICP / LCP x ICP / LCP",
+      "n_pairs": 615433,
+      "pearson_pred_true": 0.5286828894676208,
+      "mean_true_r": 0.0022460930049419403,
+      "mean_pred_r": 0.005373808089643717
+    }
+  ]
+}

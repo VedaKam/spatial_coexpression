@@ -1,0 +1,404 @@
+{
+  "n_genes": 2315,
+  "n_motifs": 879,
+  "threshold": 0.85,
+  "regions": {
+    "model_0_to_8kb": {
+      "n_pairs": 2654746,
+      "spearman_motif_vs_pred": 0.026792604150046938,
+      "spearman_motif_vs_true": 0.0187062377550217,
+      "partial_motif_vs_pred_given_true_gc": 0.018772123194425623,
+      "partial_motif_vs_true_given_gc": 0.01852185837442496,
+      "partial_pred_ci95": [
+        0.01374299276785041,
+        0.0246940604141892
+      ],
+      "partial_true_ci95": [
+        0.01333852633390607,
+        0.023545013543859808
+      ],
+      "null_partial_pred_mean": -0.0001036797293563879,
+      "null_partial_pred_max_abs": 0.0016848768375564342,
+      "deciles": [
+        {
+          "decile": 1,
+          "mean_pred_r": 0.008140192367136478,
+          "mean_true_r": 0.004355110228061676,
+          "n": 265475
+        },
+        {
+          "decile": 2,
+          "mean_pred_r": 0.008630577474832535,
+          "mean_true_r": 0.004913420882076025,
+          "n": 265474
+        },
+        {
+          "decile": 3,
+          "mean_pred_r": 0.008976075798273087,
+          "mean_true_r": 0.00517644127830863,
+          "n": 265475
+        },
+        {
+          "decile": 4,
+          "mean_pred_r": 0.009160784073174,
+          "mean_true_r": 0.005405442323535681,
+          "n": 265474
+        },
+        {
+          "decile": 5,
+          "mean_pred_r": 0.009425435215234756,
+          "mean_true_r": 0.005550414323806763,
+          "n": 265475
+        },
+        {
+          "decile": 6,
+          "mean_pred_r": 0.009564551524817944,
+          "mean_true_r": 0.005782159976661205,
+          "n": 265474
+        },
+        {
+          "decile": 7,
+          "mean_pred_r": 0.009943860583007336,
+          "mean_true_r": 0.006084469147026539,
+          "n": 265475
+        },
+        {
+          "decile": 8,
+          "mean_pred_r": 0.010139532387256622,
+          "mean_true_r": 0.006156486459076405,
+          "n": 265474
+        },
+        {
+          "decile": 9,
+          "mean_pred_r": 0.01037163008004427,
+          "mean_true_r": 0.00646157655864954,
+          "n": 265475
+        },
+        {
+          "decile": 10,
+          "mean_pred_r": 0.010807941667735577,
+          "mean_true_r": 0.006937164813280106,
+          "n": 265475
+        }
+      ],
+      "mean_hits_per_gene": 32290.12109375
+    },
+    "core_pm1kb": {
+      "n_pairs": 2654746,
+      "spearman_motif_vs_pred": 0.01673669815562879,
+      "spearman_motif_vs_true": 0.009166309174808384,
+      "partial_motif_vs_pred_given_true_gc": 0.016145100140795395,
+      "partial_motif_vs_true_given_gc": 0.013038932923102832,
+      "partial_pred_ci95": [
+        0.011461590882590116,
+        0.020521221328057414
+      ],
+      "partial_true_ci95": [
+        0.009556732537866475,
+        0.016599032653687146
+      ],
+      "null_partial_pred_mean": -5.853004132112944e-05,
+      "null_partial_pred_max_abs": 0.0010338747450626383,
+      "deciles": [
+        {
+          "decile": 1,
+          "mean_pred_r": 0.009072678163647652,
+          "mean_true_r": 0.005318089388310909,
+          "n": 265475
+        },
+        {
+          "decile": 2,
+          "mean_pred_r": 0.008962223306298256,
+          "mean_true_r": 0.005163238383829594,
+          "n": 265474
+        },
+        {
+          "decile": 3,
+          "mean_pred_r": 0.008996939286589622,
+          "mean_true_r": 0.005318456329405308,
+          "n": 265475
+        },
+        {
+          "decile": 4,
+          "mean_pred_r": 0.009185499511659145,
+          "mean_true_r": 0.00546764861792326,
+          "n": 265474
+        },
+        {
+          "decile": 5,
+          "mean_pred_r": 0.009189510717988014,
+          "mean_true_r": 0.0054303924553096294,
+          "n": 265475
+        },
+        {
+          "decile": 6,
+          "mean_pred_r": 0.009346290491521358,
+          "mean_true_r": 0.005432952661067247,
+          "n": 265475
+        },
+        {
+          "decile": 7,
+          "mean_pred_r": 0.009412684477865696,
+          "mean_true_r": 0.005609629210084677,
+          "n": 265474
+        },
+        {
+          "decile": 8,
+          "mean_pred_r": 0.009725389070808887,
+          "mean_true_r": 0.005793122109025717,
+          "n": 265474
+        },
+        {
+          "decile": 9,
+          "mean_pred_r": 0.010130858980119228,
+          "mean_true_r": 0.006225743796676397,
+          "n": 265475
+        },
+        {
+          "decile": 10,
+          "mean_pred_r": 0.01113850623369217,
+          "mean_true_r": 0.007063411641865969,
+          "n": 265475
+        }
+      ],
+      "mean_hits_per_gene": 7306.443359375
+    },
+    "mirror_-8_to_0kb": {
+      "n_pairs": 2654746,
+      "spearman_motif_vs_pred": 0.01551176565655064,
+      "spearman_motif_vs_true": 0.011025532512887065,
+      "partial_motif_vs_pred_given_true_gc": 0.007571766985509699,
+      "partial_motif_vs_true_given_gc": 0.00937477516415134,
+      "partial_pred_ci95": [
+        0.0035851170561978373,
+        0.011610888013165248
+      ],
+      "partial_true_ci95": [
+        0.005508007794899584,
+        0.01298715610080479
+      ],
+      "null_partial_pred_mean": 5.0365516950759275e-05,
+      "null_partial_pred_max_abs": 0.000947769345843917,
+      "deciles": [
+        {
+          "decile": 1,
+          "mean_pred_r": 0.008680098690092564,
+          "mean_true_r": 0.004928809590637684,
+          "n": 265475
+        },
+        {
+          "decile": 2,
+          "mean_pred_r": 0.009091300889849663,
+          "mean_true_r": 0.005247087217867374,
+          "n": 265474
+        },
+        {
+          "decile": 3,
+          "mean_pred_r": 0.009239831008017063,
+          "mean_true_r": 0.0055124652571976185,
+          "n": 265475
+        },
+        {
+          "decile": 4,
+          "mean_pred_r": 0.009376393631100655,
+          "mean_true_r": 0.005449182819575071,
+          "n": 265474
+        },
+        {
+          "decile": 5,
+          "mean_pred_r": 0.009499737061560154,
+          "mean_true_r": 0.005581121426075697,
+          "n": 265475
+        },
+        {
+          "decile": 6,
+          "mean_pred_r": 0.009738799184560776,
+          "mean_true_r": 0.0058622523210942745,
+          "n": 265475
+        },
+        {
+          "decile": 7,
+          "mean_pred_r": 0.009721108712255955,
+          "mean_true_r": 0.005803423002362251,
+          "n": 265474
+        },
+        {
+          "decile": 8,
+          "mean_pred_r": 0.00972656812518835,
+          "mean_true_r": 0.005867375060915947,
+          "n": 265474
+        },
+        {
+          "decile": 9,
+          "mean_pred_r": 0.010054787620902061,
+          "mean_true_r": 0.006278931628912687,
+          "n": 265475
+        },
+        {
+          "decile": 10,
+          "mean_pred_r": 0.010031959973275661,
+          "mean_true_r": 0.006292038131505251,
+          "n": 265475
+        }
+      ],
+      "mean_hits_per_gene": 32932.33203125
+    },
+    "distal_100kb": {
+      "n_pairs": 2654746,
+      "spearman_motif_vs_pred": 0.009201396067446901,
+      "spearman_motif_vs_true": 0.006099496583160956,
+      "partial_motif_vs_pred_given_true_gc": 0.004503852597658874,
+      "partial_motif_vs_true_given_gc": 0.004683406911247615,
+      "partial_pred_ci95": [
+        5.575390120153517e-05,
+        0.008355157030205755
+      ],
+      "partial_true_ci95": [
+        0.0017924027673957383,
+        0.008588160702210376
+      ],
+      "null_partial_pred_mean": 0.00027636722013156073,
+      "null_partial_pred_max_abs": 0.0017655946887194976,
+      "deciles": [
+        {
+          "decile": 1,
+          "mean_pred_r": 0.009235518984496593,
+          "mean_true_r": 0.00543923070654273,
+          "n": 265475
+        },
+        {
+          "decile": 2,
+          "mean_pred_r": 0.009214942343533039,
+          "mean_true_r": 0.005363998934626579,
+          "n": 265474
+        },
+        {
+          "decile": 3,
+          "mean_pred_r": 0.009287397377192974,
+          "mean_true_r": 0.0055930353701114655,
+          "n": 265475
+        },
+        {
+          "decile": 4,
+          "mean_pred_r": 0.009421679191291332,
+          "mean_true_r": 0.0055885957553982735,
+          "n": 265474
+        },
+        {
+          "decile": 5,
+          "mean_pred_r": 0.009488031268119812,
+          "mean_true_r": 0.005685014184564352,
+          "n": 265475
+        },
+        {
+          "decile": 6,
+          "mean_pred_r": 0.009554593823850155,
+          "mean_true_r": 0.005674839951097965,
+          "n": 265475
+        },
+        {
+          "decile": 7,
+          "mean_pred_r": 0.009634927846491337,
+          "mean_true_r": 0.005781203042715788,
+          "n": 265474
+        },
+        {
+          "decile": 8,
+          "mean_pred_r": 0.009601341560482979,
+          "mean_true_r": 0.0056950850412249565,
+          "n": 265474
+        },
+        {
+          "decile": 9,
+          "mean_pred_r": 0.009820627048611641,
+          "mean_true_r": 0.0059310514479875565,
+          "n": 265475
+        },
+        {
+          "decile": 10,
+          "mean_pred_r": 0.00990152359008789,
+          "mean_true_r": 0.006070632021874189,
+          "n": 265475
+        }
+      ],
+      "mean_hits_per_gene": 33487.91015625
+    }
+  },
+  "top_motifs_pred": [
+    {
+      "motif": "MA1534.2\tNR1I3",
+      "r_with_pred": 0.0202,
+      "r_with_true": 0.0151
+    },
+    {
+      "motif": "MA1596.1\tZNF460",
+      "r_with_pred": 0.0191,
+      "r_with_true": 0.0146
+    },
+    {
+      "motif": "MA1540.3\tNR5A1",
+      "r_with_pred": 0.0187,
+      "r_with_true": 0.0135
+    },
+    {
+      "motif": "MA0625.3\tNFATC3",
+      "r_with_pred": 0.017,
+      "r_with_true": 0.0109
+    },
+    {
+      "motif": "MA1513.2\tKLF15",
+      "r_with_pred": 0.0169,
+      "r_with_true": 0.0114
+    },
+    {
+      "motif": "MA1115.2\tPOU5F1",
+      "r_with_pred": 0.0169,
+      "r_with_true": 0.0124
+    },
+    {
+      "motif": "MA1549.2\tPOU6F1",
+      "r_with_pred": 0.016,
+      "r_with_true": 0.0123
+    },
+    {
+      "motif": "MA0258.2\tESR2",
+      "r_with_pred": 0.0156,
+      "r_with_true": 0.0124
+    },
+    {
+      "motif": "MA0661.2\tMEOX1",
+      "r_with_pred": 0.0149,
+      "r_with_true": 0.0111
+    },
+    {
+      "motif": "MA0704.2\tLhx4",
+      "r_with_pred": 0.0144,
+      "r_with_true": 0.0132
+    },
+    {
+      "motif": "MA0675.2\tNKX6-2",
+      "r_with_pred": 0.0139,
+      "r_with_true": 0.0109
+    },
+    {
+      "motif": "MA1522.2\tMAZ",
+      "r_with_pred": 0.0139,
+      "r_with_true": 0.0086
+    },
+    {
+      "motif": "MA1481.2\tDRGX",
+      "r_with_pred": 0.0133,
+      "r_with_true": 0.0122
+    },
+    {
+      "motif": "MA0146.3\tZfx",
+      "r_with_pred": 0.0129,
+      "r_with_true": 0.0119
+    },
+    {
+      "motif": "MA0738.2\tHIC2",
+      "r_with_pred": 0.0128,
+      "r_with_true": 0.0071
+    }
+  ]
+}

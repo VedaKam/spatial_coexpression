@@ -1,0 +1,46 @@
+gene_a,gene_b,chr_a,chr_b,true_r,pred_r,true_rank_ab,true_rank_ba,pred_rank_ab,pred_rank_ba,cpg_a,cpg_b,module_a,module_b,n_shared_terms,smallest_term_size,shared_terms,contrast_for_a,contrast_true_r,contrast_pred_r
+Slc8a1,Mybpc3,chr17,chr2,0.512,0.374,1,5,5,2,ICP,LCP,7,32,3,3,regulation of heart rate (3); cardiac muscle contraction (7); heart morphogenesis (13),Nanos3,-0.003,-0.092
+Myl4,Tnnt2,chr11,chr1,0.841,0.401,1,1,2,7,HCP,LCP,4,4,3,3,muscle filament sliding (3); cardiac muscle contraction (7); muscle contraction (8),Myt1,-0.181,-0.07
+Slc8a1,Myl4,chr17,chr11,0.375,0.367,7,13,7,3,ICP,HCP,7,4,2,3,regulation of the force of heart contraction (3); cardiac muscle contraction (7),Msi1,-0.117,-0.124
+Myo18b,Slc8a1,chr5,chr17,0.312,0.438,10,10,2,2,LCP,ICP,4,7,1,4,cardiac muscle cell development (4),Snhg11,-0.073,-0.113
+Epb42,Rhag,chr2,chr17,0.579,0.431,3,4,1,5,LCP,LCP,5,5,1,4,multicellular organismal-level iron ion homeostasis (4),Snn,-0.161,-0.104
+Tnnt2,Mybpc3,chr1,chr2,0.727,0.41,3,1,6,1,LCP,LCP,4,32,5,4,ventricular cardiac muscle tissue morphogenesis (4); cardiac muscle contraction (7); muscle contraction (8); regulation of heart contraction (9); sarcomere organization (10),Myt1,-0.151,-0.132
+Cenpa,Nusap1,chr5,chr2,0.277,0.253,6,2,2,1,HCP,HCP,9,9,1,5,mitotic cytokinesis (5),Mapt,-0.353,-0.199
+Nusap1,Smc4,chr2,chr3,0.268,0.205,3,7,5,3,HCP,HCP,9,9,1,5,mitotic chromosome condensation (5),Ctnna2,-0.158,-0.203
+Rab25,Spint2,chr3,chr7,0.322,0.183,5,4,6,3,LCP,HCP,6,43,1,5,epithelial cell morphogenesis (5),Uchl1,-0.096,-0.077
+Ndufa5,Ndufab1,chr6,chr7,0.27,0.18,3,4,10,7,HCP,HCP,1,254,2,5,proton motive force-driven mitochondrial ATP synthesis (5); aerobic respiration (5),Bnc2,-0.129,-0.108
+Slc8a1,Tnnt2,chr17,chr1,0.455,0.494,2,10,1,1,ICP,LCP,7,4,1,7,cardiac muscle contraction (7),Nanos3,-0.003,-0.092
+Myl4,Mybpc3,chr11,chr2,0.595,0.267,5,3,9,9,HCP,LCP,4,32,2,7,cardiac muscle contraction (7); muscle contraction (8),Myt1,-0.181,-0.07
+Dpysl2,Ctnna2,chr14,chr6,0.519,0.437,5,9,2,8,HCP,HCP,1,1,1,8,regulation of neuron projection development (8),Ppic,-0.252,-0.241
+Fus,Son,chr7,chr16,0.162,0.161,7,20,5,4,HCP,HCP,2,2,1,9,regulation of RNA splicing (9),Sptb,-0.135,-0.1
+Foxn1,Sprr1a,chr11,chr3,0.127,0.172,9,48,3,6,LCP,LCP,7289,6,1,9,keratinocyte differentiation (9),Myt1,-0.03,-0.051
+Tyms,Pola2,chr5,chr19,0.172,0.178,28,2,6,5,ICP,HCP,9,3194,1,9,DNA replication (9),Ctnna2,-0.254,-0.173
+Gins2,Tyms,chr8,chr5,0.226,0.162,5,7,6,9,HCP,ICP,3767,9,1,9,DNA replication (9),Snhg11,-0.186,-0.143
+Zfp36l1,Adamts12,chr12,chr15,0.115,0.214,150,54,5,10,HCP,LCP,3,3,1,9,cellular response to tumor necrosis factor (9),Myt1,-0.257,-0.207
+Mylk3,Mybpc3,chr8,chr2,0.498,0.314,1,6,3,6,LCP,LCP,5,32,1,10,sarcomere organization (10),9330159F19Rik,-0.104,-0.083
+Apoc3,Serpina1a,chr9,chr12,0.165,0.363,5,94,4,5,LCP,LCP,14352,5,1,10,response to peptide hormone (10),Snn,-0.064,-0.11
+Actg1,Cfl2,chr11,chr12,0.132,0.157,125,156,6,3,HCP,HCP,1,4,1,10,sarcomere organization (10),Sptb,-0.157,-0.063
+Tnnt2,Mylk3,chr1,chr8,0.446,0.378,12,2,9,1,LCP,LCP,4,5,1,10,sarcomere organization (10),Myt1,-0.151,-0.132
+Serpina1d,Apoc3,chr12,chr9,0.154,0.326,81,11,4,7,LCP,LCP,5,14352,1,10,response to peptide hormone (10),Snn,-0.151,-0.096
+Uchl1,Mapt,chr5,chr11,0.644,0.447,2,4,6,2,HCP,HCP,1,1,2,11,adult walking behavior (11); axonogenesis (14),Gpc3,-0.418,-0.256
+Ctnna2,Uchl1,chr6,chr5,0.541,0.465,8,10,1,3,HCP,HCP,1,1,1,14,axonogenesis (14),Rps8,-0.33,-0.257
+Ccnd1,Zfp36l1,chr7,chr12,0.139,0.257,29,82,4,2,HCP,HCP,264,3,2,14,cellular response to hypoxia (14); cell population proliferation (33),Uchl1,-0.001,-0.237
+Ctnna2,Mapt,chr6,chr11,0.589,0.44,2,12,7,3,HCP,HCP,1,1,1,14,axonogenesis (14),Rps8,-0.33,-0.257
+Gpc3,Ror2,chrX,chr13,0.295,0.268,22,1,3,2,HCP,HCP,3,3,2,15,negative regulation of canonical Wnt signaling pathway (15); positive regulation of canonical Wnt signaling pathway (16),Uchl1,-0.418,-0.256
+Slc8a1,Cryab,chr17,chr9,0.375,0.415,6,13,4,2,ICP,ICP,7,4,1,19,response to hypoxia (19),Tubb2b,-0.039,-0.136
+Ext1,Ptprg,chr15,chr14,0.183,0.157,15,8,7,2,HCP,HCP,3,7,1,19,neuron projection development (19),Uba52,-0.066,-0.128
+Adgrl2,Ext1,chr3,chr15,0.149,0.159,12,35,4,6,HCP,HCP,69,3,1,22,cell surface receptor signaling pathway (22),Rps8,-0.152,-0.141
+Dpysl2,Tubb2b,chr14,chr13,0.595,0.434,1,7,4,8,HCP,ICP,1,1,1,24,cytoskeleton organization (24),Dnm3os,-0.213,-0.227
+Fgb,Serpinf2,chr3,chr11,0.764,0.432,2,2,2,2,ICP,LCP,5,5,1,28,positive regulation of ERK1 and ERK2 cascade (28),Snn,-0.153,-0.123
+Srpk3,Dmpk,chrX,chr7,0.268,0.261,16,5,6,7,LCP,LCP,4,4,1,31,protein phosphorylation (31),Myt1,-0.115,-0.089
+Gpc3,Adamts12,chrX,chr15,0.239,0.248,51,2,10,2,HCP,LCP,3,3,1,36,cell migration (36),Myt1,-0.355,-0.22
+Hmgb2,Rpl14,chr8,chr9,0.11,0.235,194,58,7,8,HCP,HCP,9,2,1,49,spermatogenesis (49),Mapt,-0.393,-0.187
+Cnbp,Hmgb2,chr6,chr8,0.371,0.234,1,5,4,8,HCP,HCP,2,9,3,83,positive regulation of DNA-templated transcription (83); negative regulation of transcription by RNA polymerase II (101); positive regulation of transcription by RNA polymerase II (141),Mapt,-0.269,-0.158
+Hmgb2,Pcna,chr8,chr2,0.484,0.286,2,1,2,1,HCP,HCP,9,215,1,101,negative regulation of transcription by RNA polymerase II (101),Mapt,-0.393,-0.187
+Ppid,Pcna,chr3,chr2,0.174,0.208,1,65,3,8,HCP,HCP,2,215,1,101,negative regulation of transcription by RNA polymerase II (101),Mapt,-0.052,-0.087
+Cnbp,Pcna,chr6,chr2,0.308,0.23,4,5,6,7,HCP,HCP,2,215,1,101,negative regulation of transcription by RNA polymerase II (101),Mapt,-0.269,-0.158
+Chd6,Ssbp2,chr2,chr13,0.171,0.172,15,9,2,2,HCP,HCP,2,7,1,141,positive regulation of transcription by RNA polymerase II (141),Uba52,-0.13,-0.158
+Chd6,Tbl1x,chr2,chrX,0.182,0.164,10,16,5,2,HCP,HCP,2,2,1,141,positive regulation of transcription by RNA polymerase II (141),Uba52,-0.13,-0.158
+Ssbp2,Ppp1r12a,chr13,chr10,0.108,0.158,82,46,6,1,HCP,HCP,7,2,1,141,positive regulation of transcription by RNA polymerase II (141),Rps8,-0.209,-0.159
+Chd6,Bmpr1a,chr2,chr14,0.128,0.156,56,70,9,2,HCP,HCP,2,3,1,141,positive regulation of transcription by RNA polymerase II (141),Uba52,-0.13,-0.158
+Ssbp2,Chd7,chr13,chr4,0.077,0.156,243,270,8,3,HCP,HCP,7,4162,1,141,positive regulation of transcription by RNA polymerase II (141),Rps8,-0.209,-0.159
